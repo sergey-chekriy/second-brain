@@ -1,0 +1,38 @@
+# Private raw source materials, keep structure and agent instructions
+raw/**
+!raw/
+!raw/**/
+!raw/**/.gitkeep
+!raw/**/AGENTS.md
+
+# Private generated wiki, keep structure and agent instructions
+wiki/**
+!wiki/
+!wiki/**/
+!wiki/**/.gitkeep
+!wiki/**/AGENTS.md
+
+# Private generated outputs/reports, keep structure and agent instructions
+outputs/**
+!outputs/
+!outputs/**/
+!outputs/**/.gitkeep
+!outputs/**/AGENTS.md
+
+# Private brain state, keep directory only
+.brain/**
+!.brain/
+!.brain/.gitkeep
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Private generated wiki, keep structure, agent instructions and public examples
+wiki/**
+!wiki/
+!wiki/**/
+!wiki/**/.gitkeep
+!wiki/**/AGENTS.md
+!wiki/*.example.md

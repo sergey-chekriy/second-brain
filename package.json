@@ -1,0 +1,16 @@
+{
+  "name": "codex-second-brain-seed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Codex-maintained second brain: raw sources, generated markdown wiki, manifest, lint, search.",
+  "scripts": {
+    "manifest": "node tools/wiki.js manifest",
+    "index": "node tools/wiki.js index",
+    "lint": "node tools/wiki.js lint",
+    "search": "node tools/wiki.js search",
+    "remove-source": "node tools/wiki.js remove-source",
+    "check": "npm run manifest && npm run index && npm run lint"
+  },
+  "engines": { "node": ">=20" }
+}
